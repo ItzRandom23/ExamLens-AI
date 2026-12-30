@@ -86,4 +86,4 @@ pnpm start
 pnpm worker
 ```
 
-The submission draft includes the [public source repository](https://github.com/ItzRandom23/ExamLens-AI) and verified deployment URL. The demo video remains to be recorded. The organiser lists a submission deadline of December 31, 2026 at 11:59 PM IST and asks for an Adaption implementation breakdown, a public repository, a live deployment link where applicable and a 1–3 minute demonstration video. [Official Build with Adaption listing](https://api.unstop.com/workshops-webinars/build-with-adaption-gdg-on-campus-iimt-meerut-1844345)
+The submission draft includes the [public source repository](https://github.com/ItzRandom23/ExamLens-AI), verified deployment URL and [2:10 captioned walkthrough](https://github.com/ItzRandom23/ExamLens-AI/releases/tag/hackathon-demo). The organiser lists a submission deadline of December 31, 2026 at 11:59 PM IST and asks for an Adaption implementation breakdown, a public repository, a live deployment link where applicable and a 1–3 minute demonstration video. [Official Build with Adaption listing](https://api.unstop.com/workshops-webinars/build-with-adaption-gdg-on-campus-iimt-meerut-1844345)

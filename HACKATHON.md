@@ -38,8 +38,8 @@ Historical validation ranks topics using exams dated before a cutoff. The rankin
 | --- | --- |
 | Public GitHub repository | [ItzRandom23/ExamLens-AI](https://github.com/ItzRandom23/ExamLens-AI) |
 | Live deployment | [ExamLens AI](https://examlens-web-production.up.railway.app) |
-| 1–3 minute demo video | `<DEMO_VIDEO_URL>` |
+| 1–3 minute demo video | [ExamLens AI walkthrough (2:10)](https://github.com/ItzRandom23/ExamLens-AI/releases/tag/hackathon-demo) |
 
 The organiser lists individual participation and a project submission deadline of **31 December 2026 at 11:59 p.m. IST**. Include the public repository with setup instructions, an implementation breakdown of the Adaption API and model, a live link where applicable, and a walkthrough video. [Official Build with Adaption listing](https://api.unstop.com/workshops-webinars/build-with-adaption-gdg-on-campus-iimt-meerut-1844345)
 
-Record the [two-minute walkthrough](DEMO_SCRIPT.md) after running an authenticated Adaption check. Confirm the public links work and replace the placeholders before submission.
+The published walkthrough shows the live app processing synthetic papers with Adaption. The [walkthrough script](DEMO_SCRIPT.md) documents the storyboard.

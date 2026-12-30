@@ -13,4 +13,4 @@
 - [x] Prepare container configuration and hackathon materials.
 - [x] Deploy the app, background worker and private MongoDB on Railway.
 - [x] Publish the public GitHub repository.
-- [ ] Publish the demonstration video.
+- [x] Publish the demonstration video.

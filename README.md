@@ -10,7 +10,7 @@ ExamLens turns previous-year examination papers and a syllabus into evidence-bac
 
 ## Try it
 
-[Open the live ExamLens AI app](https://examlens-web-production.up.railway.app) or [explore the synthetic demo](https://examlens-web-production.up.railway.app/demo).
+[Open the live ExamLens AI app](https://examlens-web-production.up.railway.app), [explore the synthetic demo](https://examlens-web-production.up.railway.app/demo), or [watch the 2:10 walkthrough](https://github.com/ItzRandom23/ExamLens-AI/releases/tag/hackathon-demo).
 
 Open `/demo` for the synthetic Operating Systems workspace. It includes six papers, 41 approved questions, nine active syllabus topics, a printable 60-mark practice paper and a seven-day plan. The demonstration uses authored examples and requires neither an account nor provider access.
 
