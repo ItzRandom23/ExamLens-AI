@@ -1,0 +1,14 @@
+.git
+.next
+.next-e2e
+.local
+.pnpm-store
+node_modules
+.env*
+*.tsbuildinfo
+*.log
+docs
+tests
+coverage
+playwright-report
+test-results
